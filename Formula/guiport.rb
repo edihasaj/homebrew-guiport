@@ -1,8 +1,8 @@
 class Guiport < Formula
   desc "Playwright for desktop apps, built for coding agents"
   homepage "https://guiport.dev"
-  url "https://github.com/edihasaj/guiport/releases/download/v0.1.81/guiport-0.1.81-macos-universal.tar.gz"
-  sha256 "4bbe42fd21b31da087ee8153db652be13c59ccc06bad9fd6a4ff07c2dd79e5cc"
+  url "https://github.com/edihasaj/guiport/releases/download/v0.1.82/guiport-0.1.82-macos-universal.tar.gz"
+  sha256 "adac73821438e17fa6cd37e6d91a73144f41f5f7d6ecbce40b5c617f6c90ba35"
   license "MIT"
 
   depends_on macos: :ventura
@@ -35,6 +35,6 @@ class Guiport < Formula
   end
 
   test do
-    assert_match "0.1.81", shell_output("#{bin}/guiport --version")
+    assert_match "0.1.82", shell_output("#{bin}/guiport --version")
   end
 end
